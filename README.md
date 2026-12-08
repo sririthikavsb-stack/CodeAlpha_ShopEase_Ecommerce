@@ -54,8 +54,6 @@ CodeAlpha_Ecommerce_Store/
 ├── README.md
 ├── .gitignore
 │
-├── shop.db
-│
 ├── src/
 │   └── database.js
 │
@@ -146,7 +144,3 @@ Sample products are inserted automatically when the database is first initialize
 
 This project is developed for educational and internship purposes.
 ```
-
-Save பண்ணு: `Ctrl + S`.
-
-<badge color="success">File 7/8 completed</badge>
