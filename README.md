@@ -54,11 +54,9 @@ CodeAlpha_Ecommerce_Store/
 ├── README.md
 ├── .gitignore
 │
-├── src/
-│   └── database.js
+├──── database.js
 │
-└── public/
-    ├── index.html
+└── ├── index.html
     ├── style.css
     └── app.js
 ```
