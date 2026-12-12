@@ -138,7 +138,7 @@ Sample products are inserted automatically when the database is first initialize
 
 **Internship:** CodeAlpha Full Stack Development Internship
 
-**Developer:** Your Name
+**Developer:** Sri Rithika R
 
 ## License
 
